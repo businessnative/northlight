@@ -1,0 +1,28 @@
+/* ===== Northlight – design tokens. North light: the even, glare-free daylight of a studio window.
+   Grey, blue and night blue only: cool paper and mist for the light surfaces, night blue for the dark slabs,
+   one "north blue" accent (--acc on light, --acc-lt on dark). Refinement comes from a soft diagonal shaft of
+   daylight in the openings, rounded shapes and the photographs, not from warm colours. ===== */
+:root{
+  --paper:#F4F6F8;--stone:#E8ECF1;--stone-2:#DCE2E9;--fog:#DFE6EE;--fog-2:#CFD9E4;
+  --ink:#1B2A41;--ink-deep:#121C2E;--ink-soft:#24375A;--ink-line:rgba(244,246,248,.16);
+  --acc:#33599E;--acc-lt:#A9C2EA;--steel:#7489A3;--steel-ink:#52647C;
+  --on-dark:#F4F6F8;--on-dark-muted:#C3CCD8;
+  --bg:var(--paper);--fg:#18212F;--muted:#4A5466;--line:#D5DBE3;--panel:var(--stone);--accent:var(--ink);--focus:var(--acc);--error:#A3261B;
+  --font-display:'Fraunces','Iowan Old Style',Georgia,serif;
+  --font-body:'Manrope','Avenir Next','Segoe UI',system-ui,sans-serif;
+  --fw-display:400;--fs-body:1.0625rem;--lh-body:1.7;
+  --fs-h1:clamp(2.6rem,5.4vw,4.6rem);--fs-h2:clamp(1.95rem,3.4vw,2.9rem);--fs-h3:1.3125rem;--fs-lede:clamp(1.125rem,1.6vw,1.3125rem);
+  --fs-nav:.9375rem;--fs-btn:.9375rem;--fw-btn:700;--ls-btn:.01em;--fw-link:700;--link-line:var(--acc);
+  --fs-qa:1.0625rem;--fw-qa:700;
+  --wrap:1240px;--gutter:clamp(20px,5vw,64px);--space-section:clamp(76px,10vw,148px);
+  --header-h:80px;--header-bg:transparent;
+  --radius:18px;--r-xl:clamp(22px,2.6vw,34px);--btn-radius:12px;--r-photo:16px;
+  --btn-bg:var(--ink);--btn-fg:var(--paper);--btn-bg-hover:var(--acc);--btn-fg-hover:#fff;--btn-ghost-fg:var(--fg);--btn-ghost-line:rgba(20,27,39,.35);
+  --field-bg:#FAFBFC;--field-line:#8A8F98;--field-radius:10px;
+  --photo-cap:var(--muted);
+  --footer-bg:var(--ink-deep);--footer-fg:var(--paper);--footer-muted:#AFB9C7;--footer-line:rgba(244,246,248,.14);
+  --ease:cubic-bezier(.22,.7,.12,1);--ease-soft:cubic-bezier(.45,.05,.25,1);
+  --icon-a:var(--ink);--icon-b:var(--acc);
+  --m-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h11M9 4l4 4-4 4' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .95  0 0 0 0 .96  0 0 0 0 .98  .3 0 0 0 -.16'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+}
